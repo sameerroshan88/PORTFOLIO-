@@ -104,7 +104,7 @@ PORTFOLIO/
 ```
 
 - `index.html` contains the portfolio layout, styles, interactions, and content.
-- `RESUME.pdf` is the resume linked from the site.
+- The **Download resume** button downloads the current `RESUME.pdf` from this folder.
 - `data-ai-photo.png` is used in the home section.
 - `assets/aikb/` and `assets/eeg/` contain project screenshots used in project details.
 
